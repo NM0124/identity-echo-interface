@@ -1,3 +1,4 @@
+# Identity Echo Interface
 A basic Streamlit application developed as part of the **Mirai School of Technology – Virtual Summer Internship 2026**.
 
 ## Features
